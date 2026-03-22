@@ -3,13 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "eslint",
     "upload:cloudinary": "node --env-file=.env.local scripts/upload-to-cloudinary.mjs"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "cloudinary": "^2.9.0",
     "clsx": "^2.1.1",
     "lucide-react": "^0.577.0",

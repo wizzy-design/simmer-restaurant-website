@@ -1,0 +1,18 @@
+{
+  "default_branch": "master",
+  "branches": [
+    "design-review",
+    "master",
+    "origin"
+  ],
+  "parent": {
+    "design-review": "master",
+    "master": null,
+    "origin": "master"
+  },
+  "order": [
+    "master",
+    "design-review",
+    "origin"
+  ]
+}
